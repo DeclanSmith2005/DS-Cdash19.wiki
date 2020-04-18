@@ -1,0 +1,1 @@
+Today I created a repository that will contain my future GitHub code for our dashboard project. I did not create an organization however, as was discussed with Mr.Hoel. I also added the first code, which comprised of my earlier map that Mr.Hoel helped everyone create.
