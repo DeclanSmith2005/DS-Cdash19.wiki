@@ -2,5 +2,3 @@ Today I wrote in the example map code provided by Mr.Hoel to my repo and created
 
 Below is a picture of my index.html:
 
-
-![](file:///Users/Declan.Smith/Desktop/Screen%20Shot%202020-04-23%20at%2012.23.41%20PM.png)
