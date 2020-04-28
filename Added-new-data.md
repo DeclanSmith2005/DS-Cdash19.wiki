@@ -1,4 +1,5 @@
-April 27 2020
+April 27 2020 
+
 Today I updated the data for my home screen on my dashboard project. This turned out to be a little more complex than I had expected, but it wasn't too difficult. Anyways the steps of doing this were as followed:
 
 1. Download the data from John Hopkins repository
